@@ -1,0 +1,15 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+resumes/
+logs/
+*.db
+*.sqlite
+.DS_Store
+node_modules/
+cdk.out/
+.venv/
+venv/
+dist/
+*.egg-info/

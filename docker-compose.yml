@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  job-agent:
+    build: .
+    env_file: .env
+    volumes:
+      - ./resumes:/app/resumes
+      - ./logs:/app/logs
+      - ./config:/app/config
+    restart: unless-stopped
