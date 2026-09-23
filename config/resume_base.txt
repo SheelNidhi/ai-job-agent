@@ -1,0 +1,68 @@
+Sheel Nidhi Pandey
+sheelnidhi9@gmail.com | +91-7774054678 | Hyderabad, India
+linkedin.com/in/sheel-nidhi-pandey-336149a | github.com/SheelNidhi
+
+SUMMARY
+Lead Software Engineer with 13+ years delivering high-throughput backend systems
+and cloud-native microservices. Deep expertise in Java/Spring Boot, AWS (ECS, RDS,
+S3, Lambda), GCP, Kafka, Apache Spark, and 100+ TB ETL pipelines with strict
+financial SLAs. Skilled in Docker, Kubernetes, Terraform, CI/CD, and AI-augmented
+development (GitHub Copilot, Agentic AI, MCP Servers).
+
+EXPERIENCE
+
+Lead Software Engineer — Lloyds Technology Center, Hyderabad (Dec 2023 – Present)
+Stack: Java 8+, Spring Boot/Batch, Kafka, GCP (BigQuery, Cloud Run),
+       AWS (ECS, RDS, S3), Kubernetes, Terraform, Jenkins, GitLab CI,
+       React.js, TypeScript, Grafana, Splunk
+
+- Led design and delivery of a dynamic pricing engine for algorithmic trading
+  on GCP Cloud Run; improved throughput by 35% via microservices decomposition.
+- Architected 100+ TB ETL pipelines using Apache Spark and GCP BigQuery;
+  implemented Spring Batch jobs for bulk pricing and risk data with strict SLAs.
+- Deployed containerised workloads on AWS ECS and Kubernetes (GKE);
+  authored Terraform IaC for full infrastructure automation across AWS and GCP.
+- Built end-to-end CI/CD pipelines (Jenkins/GitLab CI); integrated Grafana
+  and Splunk observability for real-time health monitoring and alerting.
+- Performed JVM tuning (ZGC, G1GC) and Kafka error-handling achieving
+  near-zero regression over 12 months on production financial systems.
+- Accelerated delivery using GitHub Copilot, Agentic AI and MCP Servers;
+  mentored engineers and led KT sessions on Microservices and Kafka.
+
+Senior Software Engineer — ExeqMode Analytics, Bangalore (Sep 2017 – Nov 2023)
+Stack: Java, Spring Boot/Batch, Kafka, Apache Spark, GCP BigQuery,
+       AWS S3, React.js, TypeScript, D3.js, PostgreSQL, MongoDB, Python
+
+- Developed IFRS9 and ECL risk analysis pipelines processing millions of
+  trade records; built 100+ TB ETL workflows using Apache Spark and BigQuery.
+- Implemented Spring Batch jobs for bulk financial data; optimized SQL/PL/SQL
+  and MongoDB schema migrations improving DB performance by 40%+.
+- Leveraged AWS S3 for large-scale data lake ingestion and archival.
+- Enhanced UI with React.js, TypeScript and D3.js for financial visualization.
+
+Senior System Analyst — Nihilent Technologies, Pune (Nov 2016 – Jul 2017)
+- Designed loan management workflows ensuring data consistency across
+  distributed systems.
+
+Senior Software Engineer — Alchemy Software Solutions, Pune (Apr 2015 – Nov 2016)
+- Implemented transactional service management using Spring AOP ensuring
+  data consistency across distributed modules.
+
+Java/J2EE Developer — Agranee Solutions, Pune (Aug 2012 – Apr 2015)
+- Designed relational schemas and implemented CRUD for enterprise J2EE apps.
+
+SKILLS
+Languages  : Java 8+, Python, SQL, TypeScript, Bash
+Cloud      : AWS (ECS, Lambda, RDS, S3, SQS, SNS), GCP (Cloud Run, BigQuery, GKE)
+Frameworks : Spring Boot, Spring Batch, React.js, Hibernate, FastAPI
+Messaging  : Apache Kafka, IBM MQ, RabbitMQ
+DevOps     : Docker, Kubernetes, Terraform, Jenkins, GitLab CI, GitHub Actions
+Databases  : Oracle, PostgreSQL, MongoDB, MySQL, DynamoDB
+AI Tools   : GitHub Copilot, Agentic AI, MCP Servers
+
+EDUCATION
+B.Tech Electronics & Communication — Shri Mata Vaishno Devi University (2007–2011)
+
+AWARDS
+- TechGig Code Gladiator Finalist
+- Ace of the Month (multiple times)

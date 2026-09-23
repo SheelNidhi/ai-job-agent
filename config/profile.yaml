@@ -1,0 +1,56 @@
+personal:
+  first_name : "Sheel"
+  last_name  : "Pandey"
+  email      : "sheelnidhi9@gmail.com"
+  phone      : "+91-7774054678"
+  location   : "Hyderabad, India"
+  linkedin   : "https://linkedin.com/in/sheel-nidhi-pandey-336149a"
+  github     : "https://github.com/SheelNidhi"
+  portfolio  : "https://sheelnidhipandey.info"
+
+preferences:
+  roles:
+    - "Lead Software Engineer"
+    - "Senior Software Engineer"
+    - "Java Backend Engineer"
+    - "Cloud Engineer"
+  skills_must_have:
+    - "Java"
+    - "Spring Boot"
+    - "AWS"
+  skills_nice_to_have:
+    - "Kubernetes"
+    - "Terraform"
+    - "GCP"
+    - "Kafka"
+  locations:
+    - "Hyderabad"
+    - "Bangalore"
+    - "Remote"
+  salary_min_lpa          : 30
+  experience_years        : 13
+  job_types               :
+    - "full-time"
+  min_match_score         : 75
+  max_applications_per_day: 10
+  dry_run                 : true
+  scrapers:
+    linkedin  : true
+    indeed    : true
+    naukri    : true
+    glassdoor : false
+  cover_letter:
+    generate : true
+    tone     : "professional"
+
+resume:
+  base_path  : "config/resume_base.txt"
+  output_dir : "resumes/"
+
+notifications:
+  email         : true
+  telegram      : true
+  on_apply      : true
+  on_fail       : true
+  daily_summary : true
+  summary_time  : "20:00"
